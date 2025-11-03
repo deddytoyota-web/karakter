@@ -1,0 +1,5 @@
+{
+  "name": "Multiple Characters AI Story Weaver With Dialog",
+  "description": "An application that generates key video frames and prompts based on a story idea and up to 5 reference character images.",
+  "requestFramePermissions": []
+}
